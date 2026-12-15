@@ -14,6 +14,7 @@ with tempfile.TemporaryDirectory() as t:
     r = run('v8/analyze8.py', 'results', t + '/r.json'); ok(r.returncode == 0 and json.load(open(t + '/r.json')) == J('results/results8_part1.json'), 'statistics recompute exactly from the rows')
 R = [json.loads(l) for l in open(f'{D}/results/guide8.jsonl')]; ok(len(R) == len({(r['domain'], r['seed'], r['arm']) for r in R}) == 1440 and all(0 <= r['solved'] + r['false_positives'] <= 24 for r in R), 'GUIDE-8: 1,440 rows, none missing, duplicated or impossible')
 r = run('checks/rescore.py', 'results/programs8.jsonl', 'results/guide8.jsonl'); ok(r.returncode == 0 and json.loads(r.stdout) == dict(tasks=14400, rows=600, rows_with_same_score=600, programs_that_do_not_fit_visible_examples=0), 'separate scorer agrees on 14,400 tasks')
+r = run('checks/second_stats.py', 'results', 'results/results8_part1.json'); ok(r.returncode == 0 and '5 of 5 primary tests agree' in r.stdout, 'second statistics code, different method: 5 of 5 primary tests agree')
 g = J('governance/governance_results.json'); ok(g['passed'] == g['total'] == len(g['tests']) == 32 and all(x['passed'] for x in g['tests']), 'governance record: 32 of 32')
 G = J('GATES.json'); ok(G['gates']['G_external_replication']['status'] == 'NOT STARTED' and [G[k] for k in ('overall', 'AGI', 'RSI', 'LEVEL_E', 'independent_external_replications')] == ['NOT ACHIEVED', 'NOT ESTABLISHED', 'EXPERIMENTAL', 'NOT ESTABLISHED', 0], 'scientific status not promoted')
 print('RESULT:', 'FAILED' if bad else 'PASSED'); sys.exit(bad > 0)

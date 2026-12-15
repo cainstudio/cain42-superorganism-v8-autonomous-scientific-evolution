@@ -20,7 +20,7 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Indepen
 | The same guide with its knowledge shuffled | +0.073 | 0.060 to 0.087 | 0.03 | Supported |
 | The same policy without a guide | +0.061 | 0.048 to 0.074 | 0.03 | Supported |
 
-All four have Holm-corrected p < 0.0001. Solve rate: GUIDED 0.740, handwritten 0.698, V6's G2 0.652, plain search 0.243. Every arm had the same budget of 5,400 operations per task. GUIDED gave 108 wrong answers against 98 for the handwritten baseline, out of 2,880 tasks each.
+All four have Holm-corrected p < 0.0001. A [second statistics program](checks/second_stats.py), written separately with a different method, gives the same numbers. Solve rate: GUIDED 0.740, handwritten 0.698, V6's G2 0.652, plain search 0.243. Every arm had the same budget of 5,400 operations per task. GUIDED gave 108 wrong answers against 98 for the handwritten baseline, out of 2,880 tasks each.
 
 ## Why to be careful
 - **The practice programs have the same shape as our test tasks.** That may inflate the benefit. EXTERNAL-8 is the check, and it has not run yet.
