@@ -9,7 +9,7 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Indepen
 |---|---|---|
 | **GUIDE-8** (complete) | Does a guide learned from self-made practice programs help, when all learning is paid from the same budget? | **Yes, on our own synthetic tasks.** 4 of 4 preregistered tests supported |
 | **CHAMPION-8** (complete) | Does one long run of self-improvement beat its starting point? | **Not supported.** +0.009 [−0.001, +0.018], p = 0.10 |
-| **RECUR-8** (running) | Does improving the improver help, and does it repeat? | No result yet |
+| **RECUR-8** (running) | Does improving the improver help, and does it repeat? | No result yet ([raw rows so far](progress/README.md)) |
 | **EXTERNAL-8** (not started) | Does the guide help on tasks written outside the project? | No result yet |
 
 ### GUIDE-8: 120 task streams, 3 domains, 12 arms, 34,560 evaluations
@@ -27,6 +27,9 @@ All four have Holm-corrected p < 0.0001. Solve rate: GUIDED 0.740, handwritten 0
 - The author (an AI agent, Claude, working for the project owner) designed the method. The system learned *which operators go with which properties*. It did not invent the idea.
 - The method is not new. [BUSTLE](https://arxiv.org/abs/2007.14381) is very close. No Tier 3 or Tier 4 novelty is claimed.
 - This is internal, preregistered development evidence, not confirmatory. Nobody outside the project has checked it.
+
+## Related
+[Earlier frozen study, ASCENT-1](https://github.com/cainstudio/cain42-ascent-1-frozen-study) · [Fast engine](https://github.com/cainstudio/cain42-fast-synthesis-engine) · [Governance attack suite](https://github.com/cainstudio/cain42-governance-attack-suite) · [Exact statistics](https://github.com/cainstudio/cain42-exact-statistics)
 
 ## Contents
 [Preregistration](v8/PREREGISTRATION.md) · [Results](results/results8_part1.json) · [Limits and failures](LIMITATIONS.md) · [Gates A to H](GATES.json) · [Architecture](ARCHITECTURE.md) · [Novelty registry](NOVELTY_REGISTRY.json) · [Governance tests](governance/governance_results.json) · [Resources](RESOURCE_REPORT.md) · [Replication guide](external_replication/REPLICATION_GUIDE.md) · [Audit of V6 and V7](https://github.com/cainstudio/cain42-superorganism-v6-v7-audit-2026-12-15)
