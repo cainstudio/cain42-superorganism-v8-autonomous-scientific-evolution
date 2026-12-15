@@ -1,0 +1,19 @@
+V6_G2                              [0.764, 0.427, 0.774] 0.655 ops 3698 max over budget 1.0 2
+HAND                               [0.767, 0.41, 0.75] 0.642 ops 3621 max over budget 1.0 3
+AUTHOR                             [0.823, 0.441, 0.785] 0.683 ops 4320 max over budget 1.0000077160493828 6
+HAND+AUTHOR                        [0.847, 0.42, 0.778] 0.682 ops 4192 max over budget 1.0000077160493828 8
+GUIDED                             [0.892, 0.562, 0.795] 0.75 ops 4023 max over budget 1.0000077160493828 14
+HAND+GUIDED                        [0.896, 0.514, 0.785] 0.731 ops 3947 max over budget 1.0000077160493828 17
+GUIDED shuffled                    [0.816, 0.399, 0.788] 0.668 ops 4566 max over budget 1.0000154320987655 23
+GUIDED no_properties               [0.441, 0.236, 0.701] 0.459 ops 2855 max over budget 1.0 29
+GUIDED order_only                  [0.837, 0.476, 0.819] 0.711 ops 4172 max over budget 1.0000077160493828 35
+GUIDED no_inverse_order            [0.892, 0.58, 0.826] 0.766 ops 4001 max over budget 1.0 42
+GUIDED no inverses                 [0.549, 0.135, 0.319] 0.334 ops 5287 max over budget 1.0 48
+GUIDED on V6 policy                [0.708, 0.469, 0.726] 0.634 ops 3006 max over budget 0.9557407407407408 52
+GUIDED {'dreams': 100}             [0.889, 0.524, 0.806] 0.74 ops 4105 max over budget 1.0000077160493828 56
+GUIDED {'dreams': 800}             [0.878, 0.507, 0.83] 0.738 ops 4263 max over budget 1.0 67
+GUIDED {'own': 1}                  [0.889, 0.549, 0.792] 0.743 ops 4064 max over budget 1.0 73
+GUIDED {'own': 4}                  [0.885, 0.545, 0.806] 0.745 ops 4023 max over budget 1.0000077160493828 78
+GUIDED {'dreams': 100, 'own': 4}   [0.882, 0.503, 0.802] 0.729 ops 3996 max over budget 1.0 82
+GUIDED {'t1': 3, 't2': 8}          [0.872, 0.538, 0.816] 0.742 ops 4026 max over budget 1.0000077160493828 89
+GUIDED {'t1': 1, 't2': 3}          [0.872, 0.58, 0.816] 0.756 ops 3988 max over budget 1.0000077160493828 92

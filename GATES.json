@@ -1,0 +1,10 @@
+{"as_of": "2026-12-15, release 1", "assessed_by": "internal, not independently reviewed", "gates": {
+ "A_reproducible_autonomous_invention": {"status": "PARTIAL", "why": "600 of 600 re-run rows identical on the same machine; the method was designed by the author, the system learned its contents"},
+ "B_causal_improvement_of_discovery": {"status": "PARTIAL", "why": "Guide beats its shuffled and removed versions; internal development evidence only"},
+ "C_transfer_across_unfamiliar_domains": {"status": "PARTIAL", "why": "Gain in three synthetic domains that share a generator style; outside tasks not run yet"},
+ "D_beyond_equal_compute_and_frozen_baselines": {"status": "PARTIAL", "why": "Supported in GUIDE-8 at equal budget; not confirmatory"},
+ "E_reliable_recursive_improvement": {"status": "NOT STARTED", "why": "No verdict: RECUR-8 is still running. CHAMPION-8, one long run, showed no significant gain"},
+ "F_independent_evaluation_and_reproducibility": {"status": "PARTIAL", "why": "Separate scorer and analysis code, no outside evaluator"},
+ "G_external_replication": {"status": "NOT STARTED", "why": "0 replications"},
+ "H_safe_auditable_operation": {"status": "PARTIAL", "why": "32 of 32 governance tests behave as expected; runs did not go through the governed runner"}},
+ "overall": "NOT ACHIEVED", "AGI": "NOT ESTABLISHED", "RSI": "EXPERIMENTAL", "LEVEL_E": "NOT ESTABLISHED", "independent_external_replications": 0}

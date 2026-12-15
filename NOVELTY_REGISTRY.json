@@ -1,0 +1,54 @@
+{
+ "tiers": {
+  "1": "known method, used as is",
+  "2": "known method, adapted here",
+  "3": "combination or measurement we have not found elsewhere; prior art for the parts",
+  "4": "globally new; needs independent confirmation"
+ },
+ "tier_4_claims": 0,
+ "entries": [
+  {
+   "mechanism": "Self-taught guide (practice programs + properties -> operator ranking)",
+   "tier": 2,
+   "designed_by": "author (AI agent)",
+   "learned_by_system": "which operators go with which properties, per domain",
+   "prior_art": [
+    "BUSTLE, https://arxiv.org/abs/2007.14381 (closest: random training programs, property signatures and guided bottom-up search)",
+    "DeepCoder, https://arxiv.org/abs/1611.01989",
+    "Property signatures, https://arxiv.org/abs/2002.09030",
+    "DreamCoder dream phase, https://arxiv.org/abs/2006.08381"
+   ],
+   "baseline": "HAND_AUTHOR",
+   "evidence": "results/results8_part1.json GUIDE-8 G1 to G4"
+  },
+  {
+   "mechanism": "Guide-priced operators inside inverse-directed bottom-up search, with guide learning charged to the same budget",
+   "tier": 2,
+   "designed_by": "author (AI agent)",
+   "prior_art": [
+    "BUSTLE, https://arxiv.org/abs/2007.14381 (closest: random training programs, property signatures and guided bottom-up search)",
+    "Cost-guided bottom-up search: Probe, https://arxiv.org/abs/2010.08663",
+    "Inverse-directed search: FlashFill/PROSE witness functions, https://www.microsoft.com/en-us/research/publication/flashmeta-framework-inductive-program-synthesis/"
+   ],
+   "evidence": "GUIDE-8 ablations GUIDED_ORDER_ONLY and GUIDED_NO_INVERSES",
+   "note": "First drafted as Tier 3 and lowered to Tier 2 after a literature check found BUSTLE. What differs here: no neural network, learning is paid from the same fixed budget as solving, and the guide also orders inverse rules. Those are adaptations, not a new principle. Short check, not a systematic review."
+  },
+  {
+   "mechanism": "Improver that learns edit values from its own trial log, then tunes its own learning settings",
+   "tier": 2,
+   "designed_by": "author (AI agent)",
+   "prior_art": [
+    "Surrogate-based configuration: SMAC, https://doi.org/10.1007/978-3-642-25566-3_40"
+   ],
+   "evidence": "CHAMPION-8 C1 (no significant gain); RECUR-8 R1 and R2 still running"
+  },
+  {
+   "mechanism": "Exact inverses and algebraic laws",
+   "tier": 2,
+   "designed_by": "V6 authors",
+   "learned_by_system": "the specific inverses in each domain; nearly all are a single supplied operator",
+   "evidence": "V6, V7 and the audit repository"
+  }
+ ],
+ "tier_3_claims": 0
+}
