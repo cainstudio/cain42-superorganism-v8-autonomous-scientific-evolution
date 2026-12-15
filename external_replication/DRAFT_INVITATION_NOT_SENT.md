@@ -6,7 +6,7 @@ Status: draft. Nobody has been contacted. Sending it needs the project owner's a
 >
 > We have an internal result we cannot confirm ourselves. A bottom-up program synthesiser that generates its own practice programs, and learns from them which operators to try, solved more tasks than the same search with handwritten inverse rules, at an equal total operation budget. Three small synthetic domains, 120 task streams, difference +0.042 (95% interval +0.030 to +0.055).
 >
-> The practice programs resemble our own test generator, so this may not hold on other tasks. The approach is close to BUSTLE and builds on DeepCoder, property signatures and DreamCoder. We claim no new principle, no AGI and no established recursive self-improvement.
+> The practice programs resemble our own test generator. On outside tasks the advantage disappeared: −0.008 on 152 OEIS sequences, and an unreliable +0.016 on 23 Hacker's Delight tasks. The approach is close to BUSTLE and builds on DeepCoder, property signatures and DreamCoder. We claim no new principle, no AGI and no established recursive self-improvement.
 >
 > Would you be willing to test it on tasks you write yourselves? Code, data, preregistration, failures and a replication guide are public. Please choose your own design and publish whatever you find. We would not ask to see or approve it first.
 >

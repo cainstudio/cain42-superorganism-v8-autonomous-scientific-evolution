@@ -30,7 +30,7 @@ Recursion study: `python3 run_recursion.py <first> <last> 1 24 out.jsonl`, with 
 If you recompile the library, its checksum will differ from the one in `FROZEN.sha256`. That is expected.
 
 ## The test that matters most
-Use tasks that you wrote, in a domain you chose, with operators we have never seen. Compare GUIDED with **your** best handwritten inverses and policy at the same total operation budget. Our claim fails if GUIDED does not win there.
+Use tasks that you wrote, in a domain you chose, with operators we have never seen. Compare GUIDED with **your** best handwritten inverses and policy at the same total operation budget. Our own outside-task test already failed to show a gain, so we expect no advantage there. A clear win would be the surprising result.
 
 Suggested minimum: 3 new domains, 40 streams each, effect bar 0.03, Holm correction, all rows published.
 

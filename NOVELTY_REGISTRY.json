@@ -40,7 +40,7 @@
    "prior_art": [
     "Surrogate-based configuration: SMAC, https://doi.org/10.1007/978-3-642-25566-3_40"
    ],
-   "evidence": "CHAMPION-8 C1 (no significant gain); RECUR-8 R1 and R2 still running"
+   "evidence": "CHAMPION-8 C1, RECUR-8 R1 and R2: none supported"
   },
   {
    "mechanism": "Exact inverses and algebraic laws",

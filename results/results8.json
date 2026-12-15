@@ -1,0 +1,1427 @@
+{
+ "GUIDE-8": {
+  "streams": 120,
+  "evaluations": 34560,
+  "over_budget": 1.0000154320987655,
+  "arms": {
+   "PLAIN": {
+    "all": 0.2434,
+    "string_cipher_dev": 0.3229,
+    "bitvector_algebra_dev": 0.1219,
+    "graph_state_dev": 0.2854,
+    "false_positives": 35,
+    "ops_per_task": 4983
+   },
+   "V6_G2": {
+    "all": 0.6517,
+    "string_cipher_dev": 0.7479,
+    "bitvector_algebra_dev": 0.4615,
+    "graph_state_dev": 0.7458,
+    "false_positives": 86,
+    "ops_per_task": 3674
+   },
+   "HAND": {
+    "all": 0.6503,
+    "string_cipher_dev": 0.749,
+    "bitvector_algebra_dev": 0.4688,
+    "graph_state_dev": 0.7333,
+    "false_positives": 89,
+    "ops_per_task": 3589
+   },
+   "AUTHOR": {
+    "all": 0.6788,
+    "string_cipher_dev": 0.8052,
+    "bitvector_algebra_dev": 0.4656,
+    "graph_state_dev": 0.7656,
+    "false_positives": 92,
+    "ops_per_task": 4505
+   },
+   "HAND_AUTHOR": {
+    "all": 0.6976,
+    "string_cipher_dev": 0.8417,
+    "bitvector_algebra_dev": 0.4885,
+    "graph_state_dev": 0.7625,
+    "false_positives": 98,
+    "ops_per_task": 4368
+   },
+   "GUIDED": {
+    "all": 0.7396,
+    "string_cipher_dev": 0.8708,
+    "bitvector_algebra_dev": 0.5531,
+    "graph_state_dev": 0.7948,
+    "false_positives": 108,
+    "ops_per_task": 4076
+   },
+   "HAND_GUIDED": {
+    "all": 0.7462,
+    "string_cipher_dev": 0.8771,
+    "bitvector_algebra_dev": 0.574,
+    "graph_state_dev": 0.7875,
+    "false_positives": 108,
+    "ops_per_task": 3984
+   },
+   "GUIDED_SHUFFLED": {
+    "all": 0.6663,
+    "string_cipher_dev": 0.8156,
+    "bitvector_algebra_dev": 0.4448,
+    "graph_state_dev": 0.7385,
+    "false_positives": 94,
+    "ops_per_task": 4647
+   },
+   "GUIDED_NO_PROPERTIES": {
+    "all": 0.4389,
+    "string_cipher_dev": 0.4427,
+    "bitvector_algebra_dev": 0.2427,
+    "graph_state_dev": 0.6312,
+    "false_positives": 63,
+    "ops_per_task": 2868
+   },
+   "GUIDED_ORDER_ONLY": {
+    "all": 0.7128,
+    "string_cipher_dev": 0.8333,
+    "bitvector_algebra_dev": 0.5,
+    "graph_state_dev": 0.8052,
+    "false_positives": 102,
+    "ops_per_task": 4350
+   },
+   "GUIDED_NO_INVERSES": {
+    "all": 0.3208,
+    "string_cipher_dev": 0.5156,
+    "bitvector_algebra_dev": 0.1406,
+    "graph_state_dev": 0.3062,
+    "false_positives": 46,
+    "ops_per_task": 5332
+   },
+   "GUIDED_OWN": {
+    "all": 0.7403,
+    "string_cipher_dev": 0.8708,
+    "bitvector_algebra_dev": 0.55,
+    "graph_state_dev": 0.8,
+    "false_positives": 105,
+    "ops_per_task": 4080
+   }
+  },
+  "primary": [
+   {
+    "id": "G1",
+    "test": "GUIDED - HAND_AUTHOR",
+    "bar": 0.03,
+    "diff": 0.042,
+    "ci95": [
+     0.0295,
+     0.0545
+    ],
+    "p": 1.7891993365740846e-09,
+    "better_same_worse": [
+     67,
+     29,
+     24
+    ],
+    "p_holm": 1.7891993365740846e-09,
+    "verdict": "SUPPORTED"
+   },
+   {
+    "id": "G2",
+    "test": "GUIDED - V6_G2",
+    "bar": 0.05,
+    "diff": 0.0878,
+    "ci95": [
+     0.074,
+     0.1014
+    ],
+    "p": 1.1332316647358217e-22,
+    "better_same_worse": [
+     94,
+     20,
+     6
+    ],
+    "p_holm": 4.532926658943287e-22,
+    "verdict": "SUPPORTED"
+   },
+   {
+    "id": "G3",
+    "test": "GUIDED - GUIDED_SHUFFLED",
+    "bar": 0.03,
+    "diff": 0.0733,
+    "ci95": [
+     0.0597,
+     0.0868
+    ],
+    "p": 3.522278334358892e-19,
+    "better_same_worse": [
+     92,
+     13,
+     15
+    ],
+    "p_holm": 1.0566835003076676e-18,
+    "verdict": "SUPPORTED"
+   },
+   {
+    "id": "G4",
+    "test": "GUIDED - AUTHOR",
+    "bar": 0.03,
+    "diff": 0.0608,
+    "ci95": [
+     0.0476,
+     0.0736
+    ],
+    "p": 1.3840585810959938e-15,
+    "better_same_worse": [
+     83,
+     22,
+     15
+    ],
+    "p_holm": 2.7681171621919875e-15,
+    "verdict": "SUPPORTED"
+   }
+  ],
+  "by_domain": {
+   "GUIDED - HAND_AUTHOR": {
+    "string_cipher_dev": {
+     "diff": 0.0292,
+     "ci95": [
+      0.0125,
+      0.0469
+     ],
+     "p": 0.003232613205909729,
+     "better_same_worse": [
+      21,
+      10,
+      9
+     ]
+    },
+    "bitvector_algebra_dev": {
+     "diff": 0.0646,
+     "ci95": [
+      0.0396,
+      0.0896
+     ],
+     "p": 1.4818506315350533e-05,
+     "better_same_worse": [
+      27,
+      7,
+      6
+     ]
+    },
+    "graph_state_dev": {
+     "diff": 0.0323,
+     "ci95": [
+      0.0115,
+      0.0552
+     ],
+     "p": 0.007699728012084961,
+     "better_same_worse": [
+      19,
+      12,
+      9
+     ]
+    }
+   },
+   "GUIDED - V6_G2": {
+    "string_cipher_dev": {
+     "diff": 0.1229,
+     "ci95": [
+      0.1052,
+      0.1406
+     ],
+     "p": 7.275957614183426e-12,
+     "better_same_worse": [
+      38,
+      2,
+      0
+     ]
+    },
+    "bitvector_algebra_dev": {
+     "diff": 0.0917,
+     "ci95": [
+      0.0667,
+      0.1146
+     ],
+     "p": 3.175227902829647e-08,
+     "better_same_worse": [
+      34,
+      4,
+      2
+     ]
+    },
+    "graph_state_dev": {
+     "diff": 0.049,
+     "ci95": [
+      0.0271,
+      0.0729
+     ],
+     "p": 9.414553642272949e-05,
+     "better_same_worse": [
+      22,
+      14,
+      4
+     ]
+    }
+   },
+   "GUIDED - GUIDED_SHUFFLED": {
+    "string_cipher_dev": {
+     "diff": 0.0552,
+     "ci95": [
+      0.0375,
+      0.074
+     ],
+     "p": 8.805654942989349e-07,
+     "better_same_worse": [
+      30,
+      6,
+      4
+     ]
+    },
+    "bitvector_algebra_dev": {
+     "diff": 0.1083,
+     "ci95": [
+      0.0813,
+      0.1344
+     ],
+     "p": 4.445610102266073e-09,
+     "better_same_worse": [
+      34,
+      2,
+      4
+     ]
+    },
+    "graph_state_dev": {
+     "diff": 0.0563,
+     "ci95": [
+      0.0354,
+      0.0781
+     ],
+     "p": 1.4515593647956848e-05,
+     "better_same_worse": [
+      28,
+      5,
+      7
+     ]
+    }
+   },
+   "GUIDED - AUTHOR": {
+    "string_cipher_dev": {
+     "diff": 0.0656,
+     "ci95": [
+      0.0469,
+      0.0854
+     ],
+     "p": 1.3899989426136017e-07,
+     "better_same_worse": [
+      30,
+      7,
+      3
+     ]
+    },
+    "bitvector_algebra_dev": {
+     "diff": 0.0875,
+     "ci95": [
+      0.0635,
+      0.1104
+     ],
+     "p": 2.5815097615122795e-08,
+     "better_same_worse": [
+      34,
+      3,
+      3
+     ]
+    },
+    "graph_state_dev": {
+     "diff": 0.0292,
+     "ci95": [
+      0.0094,
+      0.051
+     ],
+     "p": 0.012398593127727509,
+     "better_same_worse": [
+      19,
+      12,
+      9
+     ]
+    }
+   }
+  },
+  "secondary": {
+   "GUIDED - GUIDED_NO_PROPERTIES": {
+    "diff": 0.3007,
+    "ci95": [
+     0.2733,
+     0.3285
+    ],
+    "p": 6.018531076210112e-35,
+    "better_same_worse": [
+     118,
+     1,
+     1
+    ]
+   },
+   "GUIDED - GUIDED_ORDER_ONLY": {
+    "diff": 0.0267,
+    "ci95": [
+     0.0163,
+     0.0368
+    ],
+    "p": 2.219897844798029e-06,
+    "better_same_worse": [
+     60,
+     42,
+     18
+    ]
+   },
+   "GUIDED - GUIDED_NO_INVERSES": {
+    "diff": 0.4188,
+    "ci95": [
+     0.3958,
+     0.4413
+    ],
+    "p": 1.504632769052528e-36,
+    "better_same_worse": [
+     120,
+     0,
+     0
+    ]
+   },
+   "GUIDED_OWN - GUIDED": {
+    "diff": 0.0007,
+    "ci95": [
+     -0.0042,
+     0.0052
+    ],
+    "p": 0.8847165890038013,
+    "better_same_worse": [
+     16,
+     91,
+     13
+    ]
+   },
+   "HAND_GUIDED - GUIDED": {
+    "diff": 0.0066,
+    "ci95": [
+     -0.0028,
+     0.016
+    ],
+    "p": 0.19208830777882588,
+    "better_same_worse": [
+     39,
+     54,
+     27
+    ]
+   },
+   "HAND_GUIDED - HAND_AUTHOR": {
+    "diff": 0.0486,
+    "ci95": [
+     0.0361,
+     0.0611
+    ],
+    "p": 1.4768162507539826e-11,
+    "better_same_worse": [
+     77,
+     27,
+     16
+    ]
+   },
+   "GUIDED - HAND": {
+    "diff": 0.0892,
+    "ci95": [
+     0.0757,
+     0.1021
+    ],
+    "p": 5.717985504006378e-23,
+    "better_same_worse": [
+     98,
+     15,
+     7
+    ]
+   },
+   "V6_G2 - HAND": {
+    "diff": 0.0014,
+    "ci95": [
+     -0.0066,
+     0.0094
+    ],
+    "p": 0.8028977230189932,
+    "better_same_worse": [
+     33,
+     56,
+     31
+    ]
+   },
+   "AUTHOR - HAND_AUTHOR": {
+    "diff": -0.0187,
+    "ci95": [
+     -0.0278,
+     -0.0101
+    ],
+    "p": 5.035969803659258e-05,
+    "better_same_worse": [
+     22,
+     43,
+     55
+    ]
+   }
+  }
+ },
+ "CHAMPION-8": {
+  "streams": 120,
+  "evaluations": 8640,
+  "over_budget": 1.0000077160493828,
+  "arms": {
+   "CHAMPION": {
+    "all": 0.733,
+    "string_cipher_dev": 0.9,
+    "bitvector_algebra_dev": 0.5187,
+    "graph_state_dev": 0.7802,
+    "false_positives": 118,
+    "ops_per_task": 4219
+   },
+   "GUIDED": {
+    "all": 0.7243,
+    "string_cipher_dev": 0.8698,
+    "bitvector_algebra_dev": 0.5271,
+    "graph_state_dev": 0.776,
+    "false_positives": 119,
+    "ops_per_task": 4072
+   },
+   "V6_G2": {
+    "all": 0.625,
+    "string_cipher_dev": 0.7406,
+    "bitvector_algebra_dev": 0.424,
+    "graph_state_dev": 0.7104,
+    "false_positives": 96,
+    "ops_per_task": 3773
+   }
+  },
+  "primary": [
+   {
+    "id": "C1",
+    "test": "CHAMPION - GUIDED",
+    "bar": 0.02,
+    "diff": 0.0087,
+    "ci95": [
+     -0.001,
+     0.0184
+    ],
+    "p": 0.10169196225481908,
+    "better_same_worse": [
+     44,
+     42,
+     34
+    ],
+    "p_holm": 0.10169196225481908,
+    "verdict": "NOT SUPPORTED"
+   }
+  ],
+  "by_domain": {
+   "CHAMPION - GUIDED": {
+    "string_cipher_dev": {
+     "diff": 0.0302,
+     "ci95": [
+      0.0156,
+      0.0448
+     ],
+     "p": 0.00037410855293273926,
+     "better_same_worse": [
+      21,
+      14,
+      5
+     ]
+    },
+    "bitvector_algebra_dev": {
+     "diff": -0.0083,
+     "ci95": [
+      -0.0302,
+      0.0135
+     ],
+     "p": 0.5272894380614161,
+     "better_same_worse": [
+      12,
+      8,
+      20
+     ]
+    },
+    "graph_state_dev": {
+     "diff": 0.0042,
+     "ci95": [
+      -0.0062,
+      0.0146
+     ],
+     "p": 0.5607719421386719,
+     "better_same_worse": [
+      11,
+      20,
+      9
+     ]
+    }
+   }
+  },
+  "secondary": {
+   "CHAMPION - V6_G2": {
+    "diff": 0.108,
+    "ci95": [
+     0.0931,
+     0.1229
+    ],
+    "p": 7.358419123744275e-26,
+    "better_same_worse": [
+     105,
+     7,
+     8
+    ]
+   }
+  }
+ },
+ "RECUR-8": {
+  "lineages": 24,
+  "search_ops": {
+   "G5": 18473507,
+   "NONREC_G5": 18167588,
+   "FIXED_IMPROVER_G5": 18371856,
+   "RANDOM_G5": 18667796
+  },
+  "search_ops_spread": 0.028,
+  "arms": {
+   "G0": [
+    0.7458,
+    0.3917,
+    0.7167,
+    0.6181
+   ],
+   "G3": [
+    0.7807,
+    0.4521,
+    0.7326,
+    0.6552
+   ],
+   "G4": [
+    0.8141,
+    0.4875,
+    0.7493,
+    0.6836
+   ],
+   "G5": [
+    0.8193,
+    0.4957,
+    0.7557,
+    0.6902
+   ],
+   "FIXED_IMPROVER_G5": [
+    0.8191,
+    0.5017,
+    0.7576,
+    0.6928
+   ],
+   "NONREC_G4": [
+    0.8071,
+    0.4832,
+    0.7431,
+    0.6778
+   ],
+   "NONREC_G5": [
+    0.8266,
+    0.5014,
+    0.7474,
+    0.6918
+   ],
+   "SCRAMBLED_G4": [
+    0.8182,
+    0.4764,
+    0.749,
+    0.6812
+   ],
+   "SCRAMBLED_G5": [
+    0.8295,
+    0.4957,
+    0.7524,
+    0.6925
+   ],
+   "NO_INHERIT_G5": [
+    0.8125,
+    0.4757,
+    0.7524,
+    0.6802
+   ],
+   "RANDOM_G3": [
+    0.8474,
+    0.4972,
+    0.7378,
+    0.6942
+   ],
+   "RANDOM_G4": [
+    0.8531,
+    0.5134,
+    0.7457,
+    0.7041
+   ],
+   "RANDOM_G5": [
+    0.8582,
+    0.521,
+    0.7601,
+    0.7131
+   ],
+   "G6_TRANSFERRED_IMPROVER": [
+    0.7821,
+    0.4462,
+    0.7545,
+    0.6609
+   ],
+   "G6_UNTRAINED_IMPROVER": [
+    0.7538,
+    0.4127,
+    0.7483,
+    0.6383
+   ],
+   "PLAIN": [
+    0.35,
+    0.175,
+    0.3208,
+    0.2819
+   ],
+   "HAND": [
+    0.7542,
+    0.4375,
+    0.7042,
+    0.6319
+   ],
+   "HAND_AUTHOR": [
+    0.8417,
+    0.4333,
+    0.7458,
+    0.6736
+   ],
+   "AUTHOR": [
+    0.8333,
+    0.3833,
+    0.7292,
+    0.6486
+   ],
+   "GUIDED": [
+    0.8875,
+    0.5708,
+    0.7875,
+    0.7486
+   ]
+  },
+  "primary": [
+   {
+    "id": "R1",
+    "test": "G5 - NONREC_G5",
+    "bar": 0.02,
+    "diff": -0.0016,
+    "ci95": [
+     -0.017,
+     0.0138
+    ],
+    "p": 0.8382357358932495,
+    "better_same_worse": [
+     12,
+     0,
+     12
+    ],
+    "p_holm": 1,
+    "verdict": "NOT SUPPORTED"
+   },
+   {
+    "id": "R2",
+    "test": "G5 - FIXED_IMPROVER_G5",
+    "bar": 0.02,
+    "diff": -0.0026,
+    "ci95": [
+     -0.0153,
+     0.0105
+    ],
+    "p": 0.6833667755126953,
+    "better_same_worse": [
+     10,
+     4,
+     10
+    ],
+    "p_holm": 1,
+    "verdict": "NOT SUPPORTED"
+   },
+   {
+    "id": "R3",
+    "test": "G5 - RANDOM_G5",
+    "bar": 0.02,
+    "diff": -0.0229,
+    "ci95": [
+     -0.0443,
+     -0.0031
+    ],
+    "p": 0.027535438537597656,
+    "better_same_worse": [
+     9,
+     0,
+     15
+    ],
+    "p_holm": 0.11014175415039062,
+    "verdict": "NOT SUPPORTED"
+   },
+   {
+    "id": "R4",
+    "test": "G5 - G0",
+    "bar": 0.05,
+    "diff": 0.0722,
+    "ci95": [
+     0.048,
+     0.0958
+    ],
+    "p": 1.1920928955078125e-07,
+    "better_same_worse": [
+     24,
+     0,
+     0
+    ],
+    "p_holm": 7.152557373046875e-07,
+    "verdict": "SUPPORTED"
+   },
+   {
+    "id": "R5",
+    "test": "G5 - GUIDED",
+    "bar": 0.02,
+    "diff": -0.0584,
+    "ci95": [
+     -0.0821,
+     -0.0353
+    ],
+    "p": 1.1920928955078125e-07,
+    "better_same_worse": [
+     0,
+     0,
+     24
+    ],
+    "p_holm": 7.152557373046875e-07,
+    "verdict": "NOT SUPPORTED"
+   },
+   {
+    "id": "R6",
+    "test": "G6_TRANSFERRED_IMPROVER - G6_UNTRAINED_IMPROVER",
+    "bar": 0.02,
+    "diff": 0.0063,
+    "ci95": [
+     -0.0125,
+     0.0255
+    ],
+    "p": 0.4804649353027344,
+    "better_same_worse": [
+     13,
+     4,
+     7
+    ],
+    "p_holm": 1,
+    "verdict": "NOT SUPPORTED"
+   }
+  ],
+  "steps": {
+   "G3 - G0": {
+    "diff": 0.0371,
+    "ci95": [
+     0.0194,
+     0.0567
+    ],
+    "p": 1.9073486328125e-06,
+    "better_same_worse": [
+     21,
+     2,
+     1
+    ]
+   },
+   "G4 - G3": {
+    "diff": 0.0285,
+    "ci95": [
+     0.0163,
+     0.0425
+    ],
+    "p": 3.814697265625e-06,
+    "better_same_worse": [
+     19,
+     4,
+     1
+    ]
+   },
+   "G5 - G4": {
+    "diff": 0.0066,
+    "ci95": [
+     -0.0046,
+     0.0172
+    ],
+    "p": 0.21978759765625,
+    "better_same_worse": [
+     14,
+     7,
+     3
+    ]
+   },
+   "G4 - NONREC_G4": {
+    "diff": 0.0058,
+    "ci95": [
+     -0.0073,
+     0.0197
+    ],
+    "p": 0.3855597972869873,
+    "better_same_worse": [
+     13,
+     1,
+     10
+    ]
+   },
+   "G5 - SCRAMBLED_G5": {
+    "diff": -0.0023,
+    "ci95": [
+     -0.0225,
+     0.0178
+    ],
+    "p": 0.8195933103561401,
+    "better_same_worse": [
+     11,
+     0,
+     13
+    ]
+   },
+   "G5 - NO_INHERIT_G5": {
+    "diff": 0.01,
+    "ci95": [
+     -0.0077,
+     0.0284
+    ],
+    "p": 0.2758979797363281,
+    "better_same_worse": [
+     15,
+     2,
+     7
+    ]
+   },
+   "NONREC_G5 - G0": {
+    "diff": 0.0737,
+    "ci95": [
+     0.0477,
+     0.0991
+    ],
+    "p": 1.1920928955078125e-07,
+    "better_same_worse": [
+     24,
+     0,
+     0
+    ]
+   },
+   "RANDOM_G5 - G0": {
+    "diff": 0.095,
+    "ci95": [
+     0.0681,
+     0.122
+    ],
+    "p": 1.1920928955078125e-07,
+    "better_same_worse": [
+     24,
+     0,
+     0
+    ]
+   }
+  },
+  "accepted": {
+   "G3": 2.0,
+   "G4": 1.58,
+   "G5": 1.0,
+   "FIXED_IMPROVER_G5": 1.17,
+   "NONREC_G4": 1.38,
+   "NONREC_G5": 1.17,
+   "SCRAMBLED_G4": 1.54,
+   "SCRAMBLED_G5": 1.17,
+   "NO_INHERIT_G5": 2.5,
+   "RANDOM_G3": 1.79,
+   "RANDOM_G4": 0.83,
+   "RANDOM_G5": 0.79,
+   "G6_TRANSFERRED_IMPROVER": 1.54,
+   "G6_UNTRAINED_IMPROVER": 1.38
+  }
+ },
+ "EXTERNAL-8": {
+  "hackers_delight": {
+   "tasks": 23,
+   "runs": 24,
+   "arms": {
+    "PLAIN": {
+     "solve_rate": 0.3043,
+     "distinct_tasks_ever_solved": 7,
+     "false_positives": 4.0,
+     "ops_per_task": 3382
+    },
+    "V6_G2": {
+     "solve_rate": 0.2609,
+     "distinct_tasks_ever_solved": 6,
+     "false_positives": 6.5,
+     "ops_per_task": 3473
+    },
+    "V6_G2_COMMUTE": {
+     "solve_rate": 0.2609,
+     "distinct_tasks_ever_solved": 6,
+     "false_positives": 6.71,
+     "ops_per_task": 3099
+    },
+    "HAND": {
+     "solve_rate": 0.2609,
+     "distinct_tasks_ever_solved": 6,
+     "false_positives": 6.46,
+     "ops_per_task": 3534
+    },
+    "HAND_AUTHOR": {
+     "solve_rate": 0.2609,
+     "distinct_tasks_ever_solved": 6,
+     "false_positives": 6.96,
+     "ops_per_task": 5181
+    },
+    "AUTHOR": {
+     "solve_rate": 0.2609,
+     "distinct_tasks_ever_solved": 6,
+     "false_positives": 6.92,
+     "ops_per_task": 5190
+    },
+    "GUIDED": {
+     "solve_rate": 0.2772,
+     "distinct_tasks_ever_solved": 7,
+     "false_positives": 7.58,
+     "ops_per_task": 5161
+    },
+    "HAND_GUIDED": {
+     "solve_rate": 0.2772,
+     "distinct_tasks_ever_solved": 7,
+     "false_positives": 7.42,
+     "ops_per_task": 5177
+    },
+    "GUIDED_SHUFFLED": {
+     "solve_rate": 0.2645,
+     "distinct_tasks_ever_solved": 7,
+     "false_positives": 7.12,
+     "ops_per_task": 5200
+    },
+    "CHAMPION": {
+     "solve_rate": 0.3098,
+     "distinct_tasks_ever_solved": 9,
+     "false_positives": 8.75,
+     "ops_per_task": 5195
+    },
+    "G5": {
+     "solve_rate": 0.2645,
+     "distinct_tasks_ever_solved": 9,
+     "false_positives": 6.79,
+     "ops_per_task": 4815
+    },
+    "NONREC_G5": {
+     "solve_rate": 0.279,
+     "distinct_tasks_ever_solved": 9,
+     "false_positives": 7.04,
+     "ops_per_task": 4635
+    },
+    "RANDOM_G5": {
+     "solve_rate": 0.2808,
+     "distinct_tasks_ever_solved": 9,
+     "false_positives": 7.33,
+     "ops_per_task": 5091
+    }
+   },
+   "contrasts": {
+    "GUIDED - V6_G2": {
+     "diff": 0.0163,
+     "ci95": [
+      0.0054,
+      0.0272
+     ],
+     "p": 0.0224609375,
+     "better_same_worse": [
+      11,
+      11,
+      2
+     ]
+    },
+    "GUIDED - PLAIN": {
+     "diff": -0.0272,
+     "ci95": [
+      -0.038,
+      -0.0163
+     ],
+     "p": 0.000244140625,
+     "better_same_worse": [
+      0,
+      11,
+      13
+     ]
+    },
+    "GUIDED - GUIDED_SHUFFLED": {
+     "diff": 0.0127,
+     "ci95": [
+      0.0,
+      0.0236
+     ],
+     "p": 0.09228515625,
+     "better_same_worse": [
+      10,
+      11,
+      3
+     ]
+    },
+    "HAND_GUIDED - HAND_AUTHOR": {
+     "diff": 0.0163,
+     "ci95": [
+      0.0054,
+      0.0272
+     ],
+     "p": 0.0224609375,
+     "better_same_worse": [
+      11,
+      11,
+      2
+     ]
+    },
+    "CHAMPION - GUIDED": {
+     "diff": 0.0326,
+     "ci95": [
+      0.0181,
+      0.0453
+     ],
+     "p": 0.000396728515625,
+     "better_same_worse": [
+      15,
+      8,
+      1
+     ]
+    },
+    "G5 - NONREC_G5": {
+     "diff": -0.0145,
+     "ci95": [
+      -0.0326,
+      0.0036
+     ],
+     "p": 0.1881103515625,
+     "better_same_worse": [
+      5,
+      8,
+      11
+     ]
+    },
+    "G5 - HAND_AUTHOR": {
+     "diff": 0.0036,
+     "ci95": [
+      -0.0072,
+      0.0163
+     ],
+     "p": 0.765625,
+     "better_same_worse": [
+      4,
+      17,
+      3
+     ]
+    },
+    "V6_G2 - HAND": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "better_same_worse": [
+      0,
+      24,
+      0
+     ]
+    },
+    "V6_G2 - PLAIN": {
+     "diff": -0.0435,
+     "ci95": [
+      -0.0435,
+      -0.0435
+     ],
+     "p": 1.1920928955078125e-07,
+     "better_same_worse": [
+      0,
+      0,
+      24
+     ]
+    },
+    "V6_G2_COMMUTE - V6_G2": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "better_same_worse": [
+      0,
+      24,
+      0
+     ]
+    }
+   },
+   "per_task_difference": {
+    "p06": 0.46
+   },
+   "guided_minus_hand_author_ci95_over_tasks": [
+    -0.0109,
+    0.0598
+   ]
+  },
+  "oeis_core": {
+   "tasks": 152,
+   "runs": 24,
+   "arms": {
+    "PLAIN": {
+     "solve_rate": 0.099,
+     "distinct_tasks_ever_solved": 16,
+     "false_positives": 16.29,
+     "ops_per_task": 5355
+    },
+    "V6_G2": {
+     "solve_rate": 0.1261,
+     "distinct_tasks_ever_solved": 20,
+     "false_positives": 58.08,
+     "ops_per_task": 4800
+    },
+    "V6_G2_COMMUTE": {
+     "solve_rate": 0.1266,
+     "distinct_tasks_ever_solved": 20,
+     "false_positives": 58.0,
+     "ops_per_task": 4741
+    },
+    "HAND": {
+     "solve_rate": 0.1187,
+     "distinct_tasks_ever_solved": 20,
+     "false_positives": 54.96,
+     "ops_per_task": 4911
+    },
+    "HAND_AUTHOR": {
+     "solve_rate": 0.1242,
+     "distinct_tasks_ever_solved": 20,
+     "false_positives": 57.29,
+     "ops_per_task": 5362
+    },
+    "AUTHOR": {
+     "solve_rate": 0.1302,
+     "distinct_tasks_ever_solved": 20,
+     "false_positives": 58.38,
+     "ops_per_task": 5352
+    },
+    "GUIDED": {
+     "solve_rate": 0.1162,
+     "distinct_tasks_ever_solved": 19,
+     "false_positives": 64.71,
+     "ops_per_task": 5342
+    },
+    "HAND_GUIDED": {
+     "solve_rate": 0.116,
+     "distinct_tasks_ever_solved": 19,
+     "false_positives": 62.12,
+     "ops_per_task": 5359
+    },
+    "GUIDED_SHUFFLED": {
+     "solve_rate": 0.1113,
+     "distinct_tasks_ever_solved": 20,
+     "false_positives": 47.83,
+     "ops_per_task": 5379
+    },
+    "CHAMPION": {
+     "solve_rate": 0.1209,
+     "distinct_tasks_ever_solved": 20,
+     "false_positives": 72.25,
+     "ops_per_task": 5387
+    },
+    "G5": {
+     "solve_rate": 0.1146,
+     "distinct_tasks_ever_solved": 20,
+     "false_positives": 53.0,
+     "ops_per_task": 5228
+    },
+    "NONREC_G5": {
+     "solve_rate": 0.1149,
+     "distinct_tasks_ever_solved": 20,
+     "false_positives": 52.04,
+     "ops_per_task": 5199
+    },
+    "RANDOM_G5": {
+     "solve_rate": 0.1143,
+     "distinct_tasks_ever_solved": 20,
+     "false_positives": 52.5,
+     "ops_per_task": 5332
+    }
+   },
+   "contrasts": {
+    "GUIDED - V6_G2": {
+     "diff": -0.0099,
+     "ci95": [
+      -0.0118,
+      -0.0079
+     ],
+     "p": 4.76837158203125e-07,
+     "better_same_worse": [
+      0,
+      2,
+      22
+     ]
+    },
+    "GUIDED - PLAIN": {
+     "diff": 0.0173,
+     "ci95": [
+      0.0156,
+      0.0192
+     ],
+     "p": 1.1920928955078125e-07,
+     "better_same_worse": [
+      24,
+      0,
+      0
+     ]
+    },
+    "GUIDED - GUIDED_SHUFFLED": {
+     "diff": 0.0049,
+     "ci95": [
+      0.0016,
+      0.0082
+     ],
+     "p": 0.01324462890625,
+     "better_same_worse": [
+      12,
+      9,
+      3
+     ]
+    },
+    "HAND_GUIDED - HAND_AUTHOR": {
+     "diff": -0.0082,
+     "ci95": [
+      -0.011,
+      -0.0055
+     ],
+     "p": 2.09808349609375e-05,
+     "better_same_worse": [
+      1,
+      4,
+      19
+     ]
+    },
+    "CHAMPION - GUIDED": {
+     "diff": 0.0047,
+     "ci95": [
+      0.0022,
+      0.0069
+     ],
+     "p": 0.002197265625,
+     "better_same_worse": [
+      14,
+      8,
+      2
+     ]
+    },
+    "G5 - NONREC_G5": {
+     "diff": -0.0003,
+     "ci95": [
+      -0.0038,
+      0.0036
+     ],
+     "p": 1.0,
+     "better_same_worse": [
+      7,
+      9,
+      8
+     ]
+    },
+    "G5 - HAND_AUTHOR": {
+     "diff": -0.0096,
+     "ci95": [
+      -0.0126,
+      -0.0066
+     ],
+     "p": 1.049041748046875e-05,
+     "better_same_worse": [
+      1,
+      3,
+      20
+     ]
+    },
+    "V6_G2 - HAND": {
+     "diff": 0.0074,
+     "ci95": [
+      0.006,
+      0.0088
+     ],
+     "p": 4.76837158203125e-07,
+     "better_same_worse": [
+      22,
+      2,
+      0
+     ]
+    },
+    "V6_G2 - PLAIN": {
+     "diff": 0.0271,
+     "ci95": [
+      0.026,
+      0.0282
+     ],
+     "p": 1.1920928955078125e-07,
+     "better_same_worse": [
+      24,
+      0,
+      0
+     ]
+    },
+    "V6_G2_COMMUTE - V6_G2": {
+     "diff": 0.0005,
+     "ci95": [
+      0.0,
+      0.0014
+     ],
+     "p": 0.5,
+     "better_same_worse": [
+      2,
+      22,
+      0
+     ]
+    }
+   },
+   "per_task_difference": {
+    "A000124": -0.79,
+    "A000326": -0.12,
+    "A001057": -0.21
+   },
+   "guided_minus_hand_author_ci95_over_tasks": [
+    -0.0206,
+    -0.0005
+   ]
+  },
+  "primary": [
+   {
+    "id": "X2",
+    "family": "hackers_delight",
+    "test": "GUIDED - HAND_AUTHOR",
+    "bar": 0.02,
+    "diff": 0.0163,
+    "ci95": [
+     -0.0109,
+     0.0598
+    ],
+    "p": 0.0224609375,
+    "better_same_worse": [
+     11,
+     11,
+     2
+    ],
+    "p_holm": 0.0224609375,
+    "verdict": "NOT SUPPORTED"
+   },
+   {
+    "id": "X1",
+    "family": "oeis_core",
+    "test": "GUIDED - HAND_AUTHOR",
+    "bar": 0.02,
+    "diff": -0.0079,
+    "ci95": [
+     -0.0206,
+     -0.0005
+    ],
+    "p": 2.09808349609375e-05,
+    "better_same_worse": [
+     1,
+     4,
+     19
+    ],
+    "p_holm": 4.1961669921875e-05,
+    "verdict": "NOT SUPPORTED"
+   }
+  ]
+ }
+}

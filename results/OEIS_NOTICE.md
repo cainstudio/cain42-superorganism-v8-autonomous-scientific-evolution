@@ -1,0 +1,1 @@
+`oeis_core.json` contains names and terms of 183 sequences from the [OEIS](https://oeis.org), copyright OEIS Foundation, reformatted from the [official export](https://github.com/oeis/oeisdata/tree/4061f521d552fb414d05d1b7d3d77ef55902cbfb) at commit `4061f52`. This one file is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

@@ -8,6 +8,8 @@ unlabelled inputs --> find exact inverses --> find algebraic laws --> write prac
                                                                                                      |
 visible examples --> measure 24 properties --> guide ranks and prices operators --> search, both ends inward --> program
 ```
+**Known weakness:** the practice programs imitate our own task generator, and the benefit did not carry over to outside tasks.
+
 Every step is paid from **one fixed operation budget**. A method that spends more on learning has less left for solving.
 
 | Part | What it does | Origin |

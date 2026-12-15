@@ -12,7 +12,8 @@ def row(f, i, **k):
     return edit(f, g)
 T = [('unchanged copy', None, False, 0), ('one byte, manifest not rebuilt', edit('README.md', lambda s: s + ' '), False, 1), ('deleted file', lambda t: os.remove(t + '/LIMITATIONS.md'), False, 1), ('extra file', lambda t: open(t + '/x', 'w').write('x'), False, 1),
      ('GUIDE-8 score raised, resealed', row('results/guide8.jsonl', 6, solved=24), True, 1), ('GUIDE-8 row deleted, resealed', edit('results/guide8.jsonl', lambda s: s.split('\n', 1)[1]), True, 1), ('frozen analysis edited, resealed', edit('v8/analyze8.py', lambda s: s + '\n#'), True, 1), ('preregistration edited, resealed', edit('v8/PREREGISTRATION.md', lambda s: s + '.'), True, 1),
-     ('null result turned into a success, resealed', edit('results/results8_part1.json', lambda s: s.replace('NOT SUPPORTED', 'SUPPORTED')), True, 1), ('replication claimed, resealed', edit('GATES.json', lambda s: s.replace('"independent_external_replications": 0', '"independent_external_replications": 1')), True, 1)]
+     ('null result turned into a success, resealed', edit('results/results8.json', lambda s: s.replace('NOT SUPPORTED', 'SUPPORTED')), True, 1), ('recursion lineage deleted, resealed', edit('results/recur8.jsonl', lambda s: s.split('\n', 1)[1]), True, 1), ('failed gate marked passed, resealed', edit('GATES.json', lambda s: s.replace('FAILED', 'PASSED')), True, 1),
+     ('replication claimed, resealed', edit('GATES.json', lambda s: s.replace('"independent_external_replications": 0', '"independent_external_replications": 1')), True, 1)]
 for name, f, reseal, want in T:
     with tempfile.TemporaryDirectory() as d:
         t = d + '/r'; shutil.copytree(D, t, ignore=shutil.ignore_patterns('.git', '__pycache__'))
