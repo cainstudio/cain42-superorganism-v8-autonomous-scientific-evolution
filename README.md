@@ -1,6 +1,6 @@
 # CAIN-42 Superorganism V8: a search that teaches itself where to look
 
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external scientific replications: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of this repository: open
 
 **Release 2, 15 December 2026. All four experiments are complete.**
 
@@ -53,3 +53,6 @@ python3 -I verify.py
 python3 -I tamper_test.py
 ```
 Code and analysis were frozen before the runs, with an [outside timestamp](v8/FROZEN.sha256.tsr) (Sectigo, 19:08:23 UTC). Release 1, which came out before the last two experiments finished, is in the commit history.
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
